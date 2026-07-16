@@ -1,0 +1,62 @@
+{
+  "product": {
+    "name": "Example insulated bottle",
+    "category": "Reusable drink bottle",
+    "actual_use": "Carries cold or hot beverages",
+    "invariants": [
+      "Straight cylindrical body with a slightly tapered shoulder",
+      "Matte dark green finish",
+      "Black screw cap with one metal carry loop",
+      "Small vertical logo centered on the lower front",
+      "No straw and no extra accessories"
+    ],
+    "included_items": [
+      "One bottle",
+      "One attached cap"
+    ]
+  },
+  "platform": "Example direct-to-consumer product page",
+  "audience": "Daily commuters",
+  "reference_images": [
+    {
+      "file": "bottle-front.jpg",
+      "view": "Front three-quarter view"
+    },
+    {
+      "file": "bottle-side.jpg",
+      "view": "Side view showing cap loop"
+    }
+  ],
+  "allowed_changes": [
+    "Background",
+    "Lighting",
+    "Crop",
+    "Camera angle within the supplied views"
+  ],
+  "verified_claims": [],
+  "deliverables": [
+    {
+      "id": "hero-white",
+      "job": "Identify the exact product clearly",
+      "placement": "Product page hero",
+      "aspect_ratio": "1:1",
+      "text_policy": "none"
+    },
+    {
+      "id": "commute-context",
+      "job": "Show realistic carry scale during a commute",
+      "placement": "Product detail page",
+      "aspect_ratio": "4:5",
+      "text_policy": "copy_safe_area"
+    }
+  ],
+  "brand_direction": {
+    "palette": "Dark green, warm gray, off-white",
+    "light": "Soft daylight",
+    "tone": "Practical, quiet, durable"
+  },
+  "prohibited_content": [
+    "Do not imply that props are included",
+    "Do not add temperature-duration or sustainability claims"
+  ]
+}

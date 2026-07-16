@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT Image 2 Ecommerce"
+  short_description: "Plan accurate ecommerce image sets and QA"
+  default_prompt: "Use $gpt-image-2-ecommerce to turn my product references into a product-preserving ecommerce image plan, production prompts, and QA checklist."
