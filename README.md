@@ -76,7 +76,7 @@ See [the worked bottle example](examples/insulated-bottle.md) for the exact brie
 
 这个 Skill 面向电商主图、详情页、白底图、场景图、卖点图和广告素材。它的第一目标不是“出图更炫”，而是先保证商品不走样：外形、比例、颜色、材质、标签位置、Logo、接口、配件数量和真实卖点都应以参考资料为准。
 
-如果你只需要中文模板，可先阅读 [AI 电商商品图工作流](https://github.com/gpt-img-2/ai-image-prompt-cookbook/blob/main/prompts/zh/ecommerce-product-workflow.md)。更多可直接改写的案例见 [Image3 GPT Image 2 提示词库](https://image3.org/zh/prompts/gpt-image-2?utm_source=github&utm_medium=repo&utm_campaign=github_gpt_image_2_ecommerce_skill&utm_content=readme_zh_library)。
+如果你只需要中文模板，可先阅读 [AI 电商商品图工作流](docs/zh/ecommerce-product-workflow.md)。更多可直接改写的案例见 [Image3 GPT Image 2 提示词库](https://image3.org/zh/prompts/gpt-image-2?utm_source=github&utm_medium=repo&utm_campaign=github_gpt_image_2_ecommerce_skill&utm_content=readme_zh_library)。
 
 ## References
 
